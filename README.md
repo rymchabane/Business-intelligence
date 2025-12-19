@@ -19,7 +19,13 @@ This project aims to combine data from two heterogenous sources and store them i
    - pyodbc
    - streamlit
    - plotly
-   
+   - seaborn
+   - sqlalchemy
+   - openpyxl
+   - xlrd
+   - matplotlib
+   - numpy
+  
 Command to install the required libraries: pip install pandas pyodbc streamlit plotly
 
 ## How to run the project
